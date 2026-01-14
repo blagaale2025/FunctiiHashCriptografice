@@ -1,0 +1,14 @@
+C:\Users\Eu\Desktop\facultate\an 2\criptografie\teme criptografie\TEMA CRIPTOGRAFIE 15 IAN\FunctiiHashCriptografice\bin\Debug\FunctiiHashCriptografice.exe.config
+C:\Users\Eu\Desktop\facultate\an 2\criptografie\teme criptografie\TEMA CRIPTOGRAFIE 15 IAN\FunctiiHashCriptografice\bin\Debug\FunctiiHashCriptografice.exe
+C:\Users\Eu\Desktop\facultate\an 2\criptografie\teme criptografie\TEMA CRIPTOGRAFIE 15 IAN\FunctiiHashCriptografice\bin\Debug\FunctiiHashCriptografice.pdb
+C:\Users\Eu\Desktop\facultate\an 2\criptografie\teme criptografie\TEMA CRIPTOGRAFIE 15 IAN\FunctiiHashCriptografice\obj\Debug\FunctiiHashCriptografice.csproj.AssemblyReference.cache
+C:\Users\Eu\Desktop\facultate\an 2\criptografie\teme criptografie\TEMA CRIPTOGRAFIE 15 IAN\FunctiiHashCriptografice\obj\Debug\MainWindow.baml
+C:\Users\Eu\Desktop\facultate\an 2\criptografie\teme criptografie\TEMA CRIPTOGRAFIE 15 IAN\FunctiiHashCriptografice\obj\Debug\MainWindow.g.cs
+C:\Users\Eu\Desktop\facultate\an 2\criptografie\teme criptografie\TEMA CRIPTOGRAFIE 15 IAN\FunctiiHashCriptografice\obj\Debug\App.g.cs
+C:\Users\Eu\Desktop\facultate\an 2\criptografie\teme criptografie\TEMA CRIPTOGRAFIE 15 IAN\FunctiiHashCriptografice\obj\Debug\FunctiiHashCriptografice_MarkupCompile.cache
+C:\Users\Eu\Desktop\facultate\an 2\criptografie\teme criptografie\TEMA CRIPTOGRAFIE 15 IAN\FunctiiHashCriptografice\obj\Debug\FunctiiHashCriptografice.g.resources
+C:\Users\Eu\Desktop\facultate\an 2\criptografie\teme criptografie\TEMA CRIPTOGRAFIE 15 IAN\FunctiiHashCriptografice\obj\Debug\FunctiiHashCriptografice.Properties.Resources.resources
+C:\Users\Eu\Desktop\facultate\an 2\criptografie\teme criptografie\TEMA CRIPTOGRAFIE 15 IAN\FunctiiHashCriptografice\obj\Debug\FunctiiHashCriptografice.csproj.GenerateResource.cache
+C:\Users\Eu\Desktop\facultate\an 2\criptografie\teme criptografie\TEMA CRIPTOGRAFIE 15 IAN\FunctiiHashCriptografice\obj\Debug\FunctiiHashCriptografice.csproj.CoreCompileInputs.cache
+C:\Users\Eu\Desktop\facultate\an 2\criptografie\teme criptografie\TEMA CRIPTOGRAFIE 15 IAN\FunctiiHashCriptografice\obj\Debug\FunctiiHashCriptografice.exe
+C:\Users\Eu\Desktop\facultate\an 2\criptografie\teme criptografie\TEMA CRIPTOGRAFIE 15 IAN\FunctiiHashCriptografice\obj\Debug\FunctiiHashCriptografice.pdb
